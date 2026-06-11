@@ -5,20 +5,21 @@ A Python-based menu-driven application that fetches user data from an API, store
 Features
 
 Fetch user data from API
-Store data in SQLite database
-View all users
-Search users by name
-Update user email
-Delete users
-Count users by city
-Export user data and summary reports to Excel
-Exception handling for API, database, and file operations
+- Store data in SQLite database
+- View all users
+- Search users by name
+- Update user email
+- Delete users
+- Count users by city
+- Export user data and summary reports to Excel
+- Exception handling for API, database, and file operations
+- 
 Technologies Used
-Python
-Requests
-SQLite3
-OpenPyXL
-API Used
+- Python
+- Requests
+- SQLite3
+- OpenPyXL
+- API Used
 
 JSONPlaceholder Users API:
 https://jsonplaceholder.typicode.com/users
